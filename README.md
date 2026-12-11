@@ -31,6 +31,8 @@ AI quota and reset reminders. Collects your usage on the Mac for ResetCalendar o
 current version 0.1.6 (build 75) · macOS 14 or later · [Privacy](https://gmkbenjamin.github.io/privacy/#resetcalendar) ·
 [All ResetCalendar releases](https://github.com/gmkbenjamin/downloads/releases?q=resetcalendar&expanded=true)
 
+**[Download ResetCalendar 0.1.16 for Windows, Linux, and Android](https://github.com/gmkbenjamin/downloads/releases/tag/resetcalendar-v0.1.16-build129)**
+
 **Setup**
 
 1. Unzip the download, move ResetCalendar to Applications and open it. It runs in the menu bar.
